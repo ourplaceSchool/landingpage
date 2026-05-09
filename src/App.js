@@ -8,6 +8,7 @@ import Home from './Home';
 import QuemSomos from './QuemSomos';
 import FaleConosco from './FaleConosco';
 import Metodologia from './Metodologia';
+import Servicos from './Servicos';
 import Galeria from './Galeria';
 import Parceiro from './Parceiro';
 
@@ -32,6 +33,7 @@ function App() {
         <Navigation />
           <Home />
           <QuemSomos />
+          <Servicos />
           <Metodologia />
           <Parceiro />
           <Galeria />
