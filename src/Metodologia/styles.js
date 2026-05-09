@@ -48,6 +48,10 @@ export const Title = styled.h1`
   color: ${({ theme }) =>  theme.colors.darkPrimary};
 
   @media ${device.tablet} {
+    font-size: 40px;
+  }
+
+  @media ${device.laptopM} {
     font-size: 60px;
   }
 
@@ -62,6 +66,10 @@ export const SubTitle = styled(Title)`
   font-size: 15px;
 
   @media ${device.tablet} {
+    font-size: 18px;
+  }
+
+  @media ${device.laptopM} {
     font-size: 36px;
   }
 
@@ -79,6 +87,12 @@ export const Information = styled.p`
   margin: 0;
 
   @media ${device.tablet} {
+    font-size: 12px;
+    line-height: 18px;
+    width: 80%;
+  }
+
+  @media ${device.laptopM} {
     font-size: 18px;
     line-height: 32px;
     width: 80%;

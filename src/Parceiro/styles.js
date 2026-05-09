@@ -48,6 +48,7 @@ export const Wrapper = styled.div`
   display: flex;
   justify-content: space-around;
   width: 85%;
+  min-height: 570px;
   background-color: ${({ theme }) => theme.colors.white};
   margin-top: 25px;
   border-radius: 8px;
@@ -192,11 +193,11 @@ export const GreenFrame = styled.div`
     left: 0;
   }
 
-  @media ${device.laptopL} {
-    top: 250px;
+  @media ${device.laptopM} {
+    top: 275px;
   }
 
   @media ${device.desktop} {
-    top: 302px;
+    top: 320px;
   }
 `;

@@ -54,6 +54,11 @@ export const CurlyBg = styled.div `
     height: 540px;
   }
 
+  @media ${device.laptopS} {
+    top: -30px;
+    height: 540px;
+  }
+
   @media ${device.laptopM} {
     top: -30px;
     height: 640px;
@@ -579,6 +584,10 @@ export const InfoWrapper = styled.div `
     align-items: flex-start;
     width: 100%;
     margin-top: 0;
+  }
+
+  @media ${device.laptopS} {
+    margin-top: 100px;
   }
 
   @media ${device.laptop} {

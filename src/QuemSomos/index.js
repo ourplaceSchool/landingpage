@@ -9,7 +9,6 @@ import {
   Info,
   H4,
   Information,
-  Bold,
   HouseLogo,
 } from './styles'
 
@@ -34,29 +33,15 @@ export default function QuemSomos() {
             />
           </ProfilePhoto>
           <Info>
-            <H4>Conheça a nossa Idealizadora</H4>
+            <H4>Fundadora e idealizadora da Our Place / Nuestro Lugar</H4>
             <Information>
-              Hello! Sou a Milena, tenho formação em psicologia, educação
-              infantil e pedagogia. Estudar inglês começou muito cedo em minha
-              vida. Eu tinha apenas 5 anos! Desde então, foram muitos anos
-              estudando em escolas de idiomas, fazendo aulas particulares, além
-              de passar um período morando na Inglaterra. Mesmo assim, tenho
-              muitas referências também do inglês falado nos Estados Unidos. O
-              tempo passa rápido e quando olho para trás, vejo uma experiência
-              de mais 14 anos, mergulhada no universo infantil, misturado com o
-              ensino da língua inglesa! Sou verdadeiramente apaixonada pelo meu
-              trabalho! Adoro inventar novidades, músicas e novas maneiras de
-              trabalhar com os materiais! Toda essa invenção é sentida e vivida
-              pelos nossos alunos e professores, que têm, de mim, todo o apoio
-              necessário! Conto com uma equipe de professores excelente! Na Our
-              Place / Nuestro Lugar, somos todos muito comprometidos com a
-              qualidade das aulas e, por isso, fazemos constantemente cursos de
-              reciclagem e aperfeiçoamento, focando tanto nas técnicas de ensino
-              quanto no conhecimento das línguas inglesa e espanhola.
+              Milena é a fundadora e idealizadora da Our Place / Nuestro Lugar, escola de inglês e espanhol com foco em aulas personalizadas e em uma experiência de aprendizagem cuidadosa e envolvente. Formada em Psicologia, Educação Infantil e Pedagogia, construiu sua trajetória unindo desenvolvimento infantil e ensino de idiomas.
               <br/>
               <br/>
-              <Bold>Welcome to Our Place! Bienvenidos a Nuestro Lugar!</Bold>
+              O contato com o inglês começou ainda na infância e se aprofundou ao longo de anos de estudo, aulas particulares e vivência internacional, incluindo um período morando na Inglaterra, além de referências do inglês utilizado nos Estados Unidos. Essa formação sustenta uma abordagem contextualizada e próxima do uso real da língua.
               <br/>
+              <br/>
+              Com mais de 14 anos de experiência na área educacional, Milena atua hoje como responsável pedagógica da Our Place / Nuestro Lugar, acompanhando o desenvolvimento dos alunos e dando suporte contínuo à equipe de professores.
             </Information>
             <HouseLogo />
           </Info>

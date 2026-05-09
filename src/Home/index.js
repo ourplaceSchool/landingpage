@@ -66,15 +66,11 @@ export default function Home() {
           Haciendo del mundo <PrimaryColor>nuestro lugar!</PrimaryColor>
         </SubTitle2>
         <TextInfoBox>
-          A <strong>Our Place/ Nuestro Lugar</strong> é uma instituição de
-          ensino afetivo, lúdico e personalizado, de acordo com os interesses de
-          cada aluno e faixa etária, que oferece o serviço no conforto de sua
-          casa, de maneira presencial ou online, sem tomar o seu tempo, ou em
-          nosso espaço estudantil, planejado para oferecer aos alunos uma
-          experiência sensorial e interativa, complementando a forma de
-          metodologia. Independentemente de onde você estiver, nos preparamos
-          para ensinar inglês de maneira efetiva e divertida, transformando
-          qualquer lugar em nossa sala de aula.
+          A  <strong>Our Place/ Nuestro Lugar</strong> é uma escola de idiomas que combina metodologia personalizada, acompanhamento individual e abordagem afetiva e lúdica para que você aprenda inglês e espanhol com significado e resultados reais.
+          <br/>
+          <br/>
+          Aqui, o aprendizado é adaptado ao seu objetivo (carreira, estudos, viagens), à sua faixa etária e ao seu estilo de aprendizagem (presencial ou online).
+
         </TextInfoBox>
       </InfoBox>
 
@@ -82,44 +78,29 @@ export default function Home() {
       <InfoWrapper>
         <InfoCard>
           <BookIcon />
-          <Titulo>Nada é mais poderoso do que a sede por conhecimento!</Titulo>
+          <Titulo><strong>Experiência de aprendizagem envolvente</strong></Titulo>
           <Information>
-          Por isso, focamos em transformar o aprendizado em um processo prazeroso,
-fazendo com que aquilo que seria uma obrigação se torne um desejo diário, ao
-trabalhar a sua ambição a favor de seu processo evolutivo e do desenvolvimento da
-língua e, assim, garantir resultados prósperos.
+            Focamos em transformar o aprendizado em uma experiência envolvente e prazerosa, em que estudar deixa de ser uma obrigação e passa a fazer parte da rotina. Estimulamos a motivação e a ambição do aluno como motor do seu desenvolvimento na aprendizagem de inglês e espanhol, garantindo evolução contínua e resultados consistentes.
           </Information>
         </InfoCard>
 
         <InfoCard>
           <OpenBookIcon />
           <Titulo>
-          Aqui você aprende inglês e espanhol de verdade!
+            <strong>Inglês e Espanhol em contextos reais!</strong>
           </Titulo>
           <Information>
-          Tanto para quem vai começar do zero, quanto para aqueles que já tiveram aulas de
-inglês e de espanhol na escola, nós oferecemos a oportunidade de aprender a se
-comunicar como um nativo. Diferentemente de outros cursos ou aulas de inglês e de
-espanhol, nós trabalhamos o idioma de maneira natural, usando todos os sentidos,
-através de atividades do dia a dia, tais como músicas, leituras e comunicação oral,
-expondo, desta forma, o aluno a vocabulários diversos, utilizados comumente
-apenas por aqueles que possuem o inglês e o espanhol como primeira língua. Nada
-de travas ou decorebas, aqui você se destaca aprendendo o inglês e o espanhol
-reais!
+            Atendemos desde quem vai começar do zero até quem já teve aulas de inglês e espanhol na escola. O foco é aprender a se comunicar de forma natural, como o idioma é usado no dia a dia por falantes nativos. Trabalhamos o inglês e o espanhol em contextos reais, por meio de músicas, leituras e prática de comunicação oral, ampliando o vocabulário e a compreensão da língua. Sem decoreba ou bloqueios: o objetivo é aprender inglês e espanhol reais, com mais confiança e fluência.
           </Information>
         </InfoCard>
 
         <InfoCard>
           <TeacherIcon />
-          <Titulo>Você é único para nós!</Titulo>
+          <Titulo>
+            <strong>Aulas personalizadas individuais ou em grupo</strong>
+          </Titulo>
           <Information>
-          Planejamos nossas aulas de maneira cuidadosa e personalizada para cada faixa
-etária, focando em abordagens efetivas, que desenvolvam o interesse dos alunos
-pelas lições! Diferentemente de outros cursos mais sistemáticos, além das aula
-individuais, trabalhamos com grupos de somente até quatro alunos na nossa sala de
-aula, pois acreditamos na individualidade de cada um e analisamos frequentemente
-os pontos fortes e aqueles a serem desenvolvidos. Assim, todos dominam os
-idiomas de maneira fluente e natural.
+            Planejamos cuidadosamente aulas personalizadas de inglês e espanhol para cada faixa etária, com abordagens efetivas que estimulam o interesse e a participação dos alunos. Oferecemos aulas individuais ou em grupos reduzidos, com no máximo quatro alunos, garantindo atenção personalizada e acompanhamento constante. Avaliamos regularmente os pontos fortes e os aspectos a desenvolver de cada estudante, promovendo o aprendizado dos idiomas de forma fluente e natural.
           </Information>
         </InfoCard>
       </InfoWrapper>
