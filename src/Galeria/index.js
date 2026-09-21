@@ -11,37 +11,37 @@ export default function Galeria() {
 
   const photos = [
     {
-      src: "https://res.cloudinary.com/ourplaceeglishschool/image/upload/v1750270159/website/Galeria/Novas%20Fotos/livros_ourplace_hawbml.jpg",
+      src: "https://res.cloudinary.com/ourplaceeglishschool/image/upload/v1790009641/website/Galeria/2026/material-did%C3%A1tico-our-place-escola-de-idiomas_egjueo.jpg",
       width: 7,
       height: 11,
     },
     {
-      src: "https://res.cloudinary.com/ourplaceeglishschool/image/upload/v1748373459/website/Galeria/Novas%20Fotos/IMG_4205_ju2aye.jpg",
+      src: "https://res.cloudinary.com/ourplaceeglishschool/image/upload/v1790009641/website/Galeria/2026/mesa-estudantil-our-place-escola-de-idiomas_k5lbql.jpg",
       width: 16,
       height: 9,
     },
     {
-      src: "https://res.cloudinary.com/ourplaceeglishschool/image/upload/v1748341921/website/Galeria/Novas%20Fotos/o4lliy6uszm1yzazkscg.jpg",
+      src: "https://res.cloudinary.com/ourplaceeglishschool/image/upload/v1790009641/website/Galeria/2026/sala-de-aula-our-place-escola-de-idiomas_jn99zz.jpg",
       width: 2,
       height: 3,
     },
     {
-      src: "https://res.cloudinary.com/ourplaceeglishschool/image/upload/v1748373481/website/Galeria/Novas%20Fotos/IMG_4316_v0rwej.jpg",
+      src: "https://res.cloudinary.com/ourplaceeglishschool/image/upload/v1790009640/website/Galeria/2026/brinquedo-did%C3%A1tico-our-place-2_i7dd6y.jpg",
       width: 3,
       height: 4,
     },
     {
-      src: "https://res.cloudinary.com/ourplaceeglishschool/image/upload/v1748373456/website/Galeria/Novas%20Fotos/IMG_4321_itrrox.jpg",
+      src: "https://res.cloudinary.com/ourplaceeglishschool/image/upload/v1790009641/website/Galeria/2026/brinquedo-did%C3%A1tico-our-place_l9dh1p.jpg",
       width: 16,
       height: 9,
     },
     {
-      src: "https://res.cloudinary.com/ourplaceeglishschool/image/upload/v1748373454/website/Galeria/Novas%20Fotos/IMG_4201_gmu8fn.jpg",
+      src: "https://res.cloudinary.com/ourplaceeglishschool/image/upload/v1790009640/website/Galeria/2026/espa%C3%A7o-l%C3%BAdico-our-place_ltqw7r.jpg",
       width: 16,
       height: 9,
     },
     {
-      src: "https://res.cloudinary.com/ourplaceeglishschool/image/upload/v1748341922/website/Galeria/Novas%20Fotos/f4h8tgxnfz78xv0gezvf.jpg",
+      src: "https://res.cloudinary.com/ourplaceeglishschool/image/upload/v1790009640/website/Galeria/2026/espa%C3%A7o-l%C3%BAdico-our-place-2_apqavp.jpg",
       width: 16,
       height: 9,
     },
@@ -51,17 +51,17 @@ export default function Galeria() {
       height: 9,
     },
     {
-      src: "https://res.cloudinary.com/ourplaceeglishschool/image/upload/v1748341922/website/Galeria/Novas%20Fotos/kxjqetqtc5nqhlccmaf8.jpg",
+      src: "https://res.cloudinary.com/ourplaceeglishschool/image/upload/v1790009640/website/Galeria/2026/espa%C3%A7o-infantil-our-place_tt9nln.jpg",
       width: 2,
       height: 3,
     },
     {
-      src: "https://res.cloudinary.com/ourplaceeglishschool/image/upload/v1748534202/website/Galeria/Novas%20Fotos/wtqljkyogsdxctkhipvv.jpg",
+      src: "https://res.cloudinary.com/ourplaceeglishschool/image/upload/v1790009640/website/Galeria/2026/mochila-our-place-escola-de-idiomas_a4z54w.jpg",
       width: 16,
       height: 9,
     },
     {
-      src: "https://res.cloudinary.com/ourplaceeglishschool/image/upload/v1748534202/website/Galeria/Novas%20Fotos/v03xnykeomkdpih6if8q.jpg",
+      src: "https://res.cloudinary.com/ourplaceeglishschool/image/upload/v1790009639/website/Galeria/2026/espa%C3%A7o-infantil-our-place-2_vnzdvx.jpg",
       width: 2,
       height: 3,
     },
