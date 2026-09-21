@@ -33,9 +33,9 @@ export default function QuemSomos() {
             />
           </ProfilePhoto>
           <Info>
-            <H4>Fundadora e idealizadora da Our Place / Nuestro Lugar</H4>
+            <H4>Fundadora e idealizadora da Our Place - Escola de Idiomas</H4>
             <Information>
-              Milena é a fundadora e idealizadora da Our Place / Nuestro Lugar, escola de inglês e espanhol com foco em aulas personalizadas e em uma experiência de aprendizagem cuidadosa e envolvente. Formada em Psicologia, Educação Infantil e Pedagogia, construiu sua trajetória unindo desenvolvimento infantil e ensino de idiomas.
+              Milena é a fundadora e idealizadora da Our Place - Escola de Idiomas, escola de inglês, espanhol, italiano, francês e português com foco em aulas personalizadas e em uma experiência de aprendizagem cuidadosa e envolvente. Formada em Psicologia, Educação Infantil e Pedagogia, construiu sua trajetória unindo desenvolvimento infantil e ensino de idiomas.
               <br/>
               <br/>
               O contato com o inglês começou ainda na infância e se aprofundou ao longo de anos de estudo, aulas particulares e vivência internacional, incluindo um período morando na Inglaterra, além de referências do inglês utilizado nos Estados Unidos. Essa formação sustenta uma abordagem contextualizada e próxima do uso real da língua.

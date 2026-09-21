@@ -162,16 +162,16 @@ export default function Metodologia() {
           <Title>A Life-long learning… </Title>
           <SubTitle>Un aprendizaje para toda la vida…</SubTitle>
           <Information>
-          Nossa metodologia de ensino de inglês e espanhol é baseada na criação de contextos significativos de aprendizagem, adaptados a cada faixa etária. Trabalhamos o idioma de forma natural por meio de atividades do dia a dia, como leitura, culinária, músicas, histórias, brincadeiras e desafios, promovendo um aprendizado contínuo, orgânico e eficiente.
-          <br/>
-          <br/>
-          A abordagem segue o princípio do life-long learning, incentivando o contato constante com a língua ao longo do desenvolvimento do aluno. Dessa forma, o aprendizado acontece de maneira progressiva, respeitando o ritmo individual e fortalecendo a comunicação desde os primeiros níveis.
-          <br/>
-          <br/>
-          A partir da alfabetização completa em língua portuguesa, utilizamos como referência o Common European Framework of Reference for Languages (CEFR). No ensino de inglês, seguimos também a Cambridge English Scale, e no ensino de espanhol, o Marco Común Europeo de Referencia para las Lenguas e a escala DELE (Diploma de Español como Lengua Extranjera).
-          <br/>
-          <br/>
-          Esses referenciais orientam o acompanhamento do nível de proficiência de cada aluno e permitem um ensino individualizado, completo e alinhado às exigências das certificações oficiais.
+            Nossa metodologia de ensino de idiomas (inglês, espanhol, francês e italiano) é  baseada na criação de contextos significativos de aprendizagem, adaptados a cada faixa etária. Trabalhamos o idioma de forma natural por meio de atividades do dia a dia, como leitura, culinária, músicas, histórias, brincadeiras e desafios, promovendo um aprendizado contínuo, orgânico e eficiente.
+            <br />
+            <br />
+            A abordagem segue o princípio do life-long learning, incentivando o contato constante com a língua ao longo do desenvolvimento do aluno. Dessa forma, o aprendizado acontece de maneira progressiva, respeitando o ritmo individual e fortalecendo a comunicação desde os primeiros níveis.
+            <br />
+            <br />
+            A partir da alfabetização completa em língua portuguesa, utilizamos como referência o Common European Framework of Reference for Languages (CEFR). No ensino de inglês, seguimos também a Cambridge English Scale, e no ensino de espanhol, o Marco Común Europeo de Referencia para las Lenguas e a escala DELE (Diploma de Español como Lengua Extranjera).
+            <br />
+            <br />
+            Esses referenciais orientam o acompanhamento do nível de proficiência de cada aluno e permitem um ensino individualizado, completo e alinhado às exigências das certificações oficiais.
           </Information>
         </Wrapper>
 

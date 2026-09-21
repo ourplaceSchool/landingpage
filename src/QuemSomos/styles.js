@@ -75,6 +75,7 @@ export const Wrapper = styled.div`
 
   @media ${device.laptopM} {
     width: 75%;
+    height: 800px;
   }
 `;
 export const ColoredBg = styled.div `
@@ -200,6 +201,10 @@ export const H4 = styled.h4`
   }
 
   @media ${device.laptopM} {
+    margin-top: 0px;
+  }
+
+  @media ${device.laptopL} {
     margin-top: 70px;
   }
 
@@ -224,7 +229,7 @@ export const Information = styled.p`
 
   @media ${device.laptopM} {
     margin-top: 10px;
-    font-size: 14px;
+    font-size: 18px;
   }
 
   @media ${device.desktop} {
