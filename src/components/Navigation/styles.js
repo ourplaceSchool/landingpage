@@ -61,7 +61,7 @@ export const TopBg = styled.div `
   }
 
   @media ${device.tablet} {
-    top: -28%;
+    top: -25%;
     right: 40.26%;
     bottom: 83.55%;
     left: -5.47%;

@@ -43,14 +43,14 @@ export const CurlyBg = styled.div `
     background-repeat: no-repeat;
     background-size: contain;
     width: 100%;
-    height: 380px;
+    height: 340px;
     z-index: 1;
     margin-top: 100px;
   }
 
   @media ${device.laptopS} {
     top: -30px;
-    height: 540px;
+    height: 300px;
   }
 
   @media ${device.laptop} {
@@ -138,8 +138,13 @@ export const ArrowCurvey = styled.div `
   }
 
   @media ${device.tablet} {
-    top: 315px;
-    left: 65px;
+    top: 350px;
+    left: 95px;
+  }
+  
+  @media ${device.laptopS} {
+    top: 350px;
+    left: 95px;
   }
 
   @media ${device.laptop} {
@@ -244,10 +249,15 @@ export const Title2 = styled.h1`
 
   @media ${device.tablet} {
     flex-direction: row;
-    font-size: 33px;
     width: 80%;
-    top: 530px;
+    font-size: 33px;
+    top: 430px;
     left: 165px;
+  }
+
+  @media ${device.laptopS} {
+    font-size: 33px;
+    top: 430px;
   }
 
   @media ${device.laptop} {
@@ -276,15 +286,23 @@ export const Title2 = styled.h1`
 `;
 
 export const SubTitle2 = styled(Title2)`
-  top: 410px;
-  left: 30px;
-  font-size: 20px;
+  font-size: 16px;
+  width: 70%;
+  top: 490px;
+  left: 50px;
 
-  @media ${device.tablet} {
-    font-size: 25px;
+  @media ${device.laptopS} {
+    font-size: 16px;
     width: 70%;
-    top: 570px;
-    left: 180px;
+    top: 490px;
+    left: 50px;
+  }
+
+  @media ${device.laptopS} {
+    font-size: 16px;
+    width: 70%;
+    top: 490px;
+    left: 50px;
   }
 
   @media ${device.laptop} {
@@ -311,15 +329,23 @@ export const SubTitle2 = styled(Title2)`
   }`;
 
 export const SubTitle3 = styled(Title2)`
-  top: 410px;
-  left: 30px;
-  font-size: 20px;
+  font-size: 16px;
+  width: 70%;
+  top: 490px;
+  left: 400px;
 
   @media ${device.tablet} {
-    font-size: 25px;
+    font-size: 16px;
     width: 70%;
-    top: 570px;
-    left: 180px;
+    top: 490px;
+    left: 400px;
+  }
+  
+  @media ${device.laptopS} {
+    font-size: 16px;
+    width: 70%;
+    top: 490px;
+    left: 400px;
   }
 
   @media ${device.laptop} {
@@ -350,10 +376,17 @@ export const SubTitle4 = styled(Title2)`
   font-size: 20px;
 
   @media ${device.tablet} {
-    font-size: 25px;
+    font-size: 16px;
     width: 70%;
-    top: 570px;
-    left: 180px;
+    top: 510px;
+    left: 50px;
+  }
+
+  @media ${device.laptopS} {
+    font-size: 16px;
+    width: 70%;
+    top: 510px;
+    left: 50px;
   }
 
   @media ${device.laptop} {
@@ -384,10 +417,17 @@ export const SubTitle5 = styled(Title2)`
   font-size: 20px;
 
   @media ${device.tablet} {
-    font-size: 25px;
+    font-size: 16px;
     width: 70%;
-    top: 570px;
-    left: 180px;
+    top: 510px;
+    left: 400px;
+  }
+
+  @media ${device.laptopS} {
+    font-size: 16px;
+    width: 70%;
+    top: 510px;
+    left: 400px;
   }
 
   @media ${device.laptop} {
@@ -461,8 +501,13 @@ export const TextInfoBox = styled.p`
   text-align: center;
 
   @media ${device.tablet} {
-    top: 630px;
-    left: 50px;
+    top: 535px;
+    font-size: 14px;
+  }
+
+  @media ${device.laptopS} {
+    top: 550px;
+    font-size: 14px;
   }
 
   @media ${device.laptop} {
@@ -501,8 +546,19 @@ export const H5 = styled.h5 `
   }
 
   @media ${device.tablet} {
+    width: 60%;
+    margin-top: 50px;
+    margin-left: 40px;
     font-size: 22px;
   }
+
+  @media ${device.laptopS} {
+    width: 60%;
+    margin-top: 50px;
+    margin-left: 40px;
+    font-size: 22px;
+  }
+
   @media ${device.laptop} {
     font-size: 25px;
     margin-left: 50px;
@@ -539,9 +595,15 @@ export const Button = styled.button `
   @media ${device.tablet} {
     font-size: 14px;
     width: 223px;
-    top: 273px;
-    left: 108px;
+    top: 320px;
+    left: 180px;
   }
+  
+  @media ${device.laptopS} {
+    top: 320px;
+    left: 180px;
+  }
+
   @media ${device.laptop} {
     font-size: 18px;
     width: 277px;
@@ -770,6 +832,12 @@ export const ButtonBottom = styled.button `
 
   @media ${device.tablet} {
     margin-top: 20px;
+  }
+
+  @media ${device.laptopS} {
+    margin-top: 18px;
+    font-size: 18px;
+    height: 40px;
   }
 
   @media ${device.desktop} {

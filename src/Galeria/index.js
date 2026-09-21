@@ -90,8 +90,6 @@ export default function Galeria() {
         onClick={openLightbox}
         photos={enhancedPhotos}
         columns={(containerWidth) => {
-          if (containerWidth < 768) return 1;
-          if (containerWidth < 1024) return 2;
           if (containerWidth < 1300) return 3;
           return 4;
         }}

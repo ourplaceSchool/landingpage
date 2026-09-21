@@ -32,4 +32,10 @@ export const GalleryWrapper = styled.div `
       margin-right: 60px;
       padding: 24px;
     }
+
+    @media ${device.laptopS} {
+      margin-left: 60px;
+      margin-right: 60px;
+      padding: 24px;
+    }
 `;
