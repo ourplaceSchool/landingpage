@@ -92,6 +92,10 @@ export const Information = styled.p`
     width: 80%;
   }
 
+  @media ${device.laptop} {
+    font-size: 14px;
+  }
+
   @media ${device.laptopM} {
     font-size: 18px;
     line-height: 32px;

@@ -48,14 +48,14 @@ export const CurlyBg = styled.div `
     margin-top: 100px;
   }
 
-  @media ${device.laptop} {
+  @media ${device.laptopS} {
     top: -30px;
     height: 540px;
   }
 
-  @media ${device.laptopS} {
+  @media ${device.laptop} {
     top: -30px;
-    height: 540px;
+    height: 420px;
   }
 
   @media ${device.laptopM} {
@@ -143,7 +143,7 @@ export const ArrowCurvey = styled.div `
   }
 
   @media ${device.laptop} {
-    top: 370px;
+    top: 400px;
     left: 151px;
     width: 90px;
     height: 90px;
@@ -205,9 +205,9 @@ export const SubTitle = styled(Title)`
 
   @media ${device.laptopM} {
     font-size: 38px;
-  }
-
-  @media ${device.laptopL} {
+    font-size: 30px;
+    top: 550px;
+    left: 250px;
     margin-top: 5px;
   }
 
@@ -252,7 +252,7 @@ export const Title2 = styled.h1`
 
   @media ${device.laptop} {
     font-size: 48px;
-    top: 610px;
+    top: 480px;
   }
 
   @media ${device.laptopM} {
@@ -288,8 +288,9 @@ export const SubTitle2 = styled(Title2)`
   }
 
   @media ${device.laptop} {
-    font-size: 36px;
-    top: 670px;
+    font-size: 24px;
+    top: 560px;
+    left: 50px;
   }
 
   @media ${device.laptopM} {
@@ -322,8 +323,9 @@ export const SubTitle3 = styled(Title2)`
   }
 
   @media ${device.laptop} {
-    font-size: 36px;
-    top: 670px;
+    font-size: 24px;
+    top: 590px;
+    left: 50px;
   }
 
   @media ${device.laptopM} {
@@ -355,8 +357,9 @@ export const SubTitle4 = styled(Title2)`
   }
 
   @media ${device.laptop} {
-    font-size: 36px;
-    top: 670px;
+    font-size: 24px;
+    top: 560px;
+    left: 500px;
   }
 
   @media ${device.laptopM} {
@@ -388,8 +391,9 @@ export const SubTitle5 = styled(Title2)`
   }
 
   @media ${device.laptop} {
-    font-size: 36px;
-    top: 670px;
+    font-size: 24px;
+    top: 590px;
+    left: 500px;
   }
 
   @media ${device.laptopM} {
@@ -462,7 +466,7 @@ export const TextInfoBox = styled.p`
   }
 
   @media ${device.laptop} {
-    top: 750px;
+    top: 650px;
     font-size: 18px;
   }
 
@@ -501,6 +505,7 @@ export const H5 = styled.h5 `
   }
   @media ${device.laptop} {
     font-size: 25px;
+    margin-left: 50px;
   }
   @media ${device.laptopM} {
     font-size: 32px;
@@ -539,10 +544,10 @@ export const Button = styled.button `
   }
   @media ${device.laptop} {
     font-size: 18px;
-    top: 320px;
     width: 277px;
     height: 35px;
-    left: 212px;
+    top: 380px;
+    left: 270px;
   }
 
   @media ${device.laptopM} {

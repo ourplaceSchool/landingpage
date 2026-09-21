@@ -40,6 +40,11 @@ export const SubTitle = styled.h1`
   width: 100%;
   z-index: 2;
 
+
+  @media ${device.laptop} {
+    font-size: 24px;
+  }
+
   @media ${device.laptopM} {
     font-size: 32px;
   }

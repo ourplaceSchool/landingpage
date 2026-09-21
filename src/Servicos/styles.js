@@ -79,6 +79,10 @@ export const Information = styled.p`
     width: 80%;
   }
 
+  @media ${device.laptop} {
+    font-size: 14px;
+  }
+
   @media ${device.laptopM} {
     font-size: 18px;
     line-height: 32px;
@@ -95,8 +99,8 @@ export const SunIcon = styled.div `
   background-image: url(${sunIcon});
   background-repeat: no-repeat;
   background-size: contain;
-  width: 149px;
-  height: 154px;
+  width: 129px;
+  height: 134px;
   align-self: baseline;
   z-index: 1;
   position: absolute;
