@@ -56,6 +56,9 @@ export default function Navigation() {
                   <SubLink>
                     <Link href="#aula-ingles">Aulas de Inglês</Link>
                     <Link href="#aula-espanhol">Aulas de Espanhol</Link>
+                    <Link href="#aula-italiano">Aulas de Italiano</Link>
+                    <Link href="#aula-frances">Aulas de Francês</Link>
+                    <Link href="#aula-portugues">Aulas de Português</Link>
                     <Link href="#aula-individuais">Aulas Individuais</Link>
                     <Link href="#aula-grupo">Aulas em Grupo (até 4 alunos)</Link>
                     <Link href="#aula-criancas">Aulas de para Crianças</Link>
@@ -85,6 +88,9 @@ export default function Navigation() {
               <SubMenu>
                 <Link href="#aula-ingles">Aulas de Inglês</Link>
                 <Link href="#aula-espanhol">Aulas de Espanhol</Link>
+                <Link href="#aula-italiano">Aulas de Italiano</Link>
+                <Link href="#aula-frances">Aulas de Francês</Link>
+                <Link href="#aula-portugues">Aulas de Português</Link>
                 <Link href="#aula-individuais">Aulas Individuais</Link>
                 <Link href="#aula-grupo">Aulas em Grupo (até 4 alunos)</Link>
                 <Link href="#aula-criancas">Aulas de para Crianças</Link>

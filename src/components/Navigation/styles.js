@@ -149,7 +149,7 @@ export const SubMenu = styled.div.attrs({ className: 'submenu-target' })`
   background-color: ${({ theme }) => theme.colors.primaryHover};
   display: flex;
   justify-content: center;
-  padding: 10px;
+  padding: 10px 0;
 
   opacity: 0;
   visibility: hidden;
