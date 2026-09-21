@@ -110,22 +110,23 @@ export const SunIcon = styled.div `
   transform: rotate(-90deg);
 `;
 export const HouseLogo = styled.div `
-  background-image: url(${houseLogo});
-  background-repeat: no-repeat;
-  background-size: contain;
-  opacity: .6;
-  width: 153px;
-  height: 88px;
-  align-self: baseline;
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  margin-bottom: 22px;
-  margin-left: 13px;
-  z-index: 0;
+  display: none;
 
   @media ${device.tablet} {
-
+    display: block;
+    background-image: url(${houseLogo});
+    background-repeat: no-repeat;
+    background-size: contain;
+    opacity: .6;
+    width: 153px;
+    height: 88px;
+    align-self: baseline;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    margin-bottom: 22px;
+    margin-left: 13px;
+    z-index: 0;
   }
 `;
 export const RainbowIcon = styled.div `

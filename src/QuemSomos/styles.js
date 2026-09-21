@@ -64,6 +64,10 @@ export const Wrapper = styled.div`
   position: relative;
   z-index: 2;
 
+  @media ${device.mobilem} {
+    height: 700px;
+  }
+
   @media ${device.mobileL} {
     margin-top: 48px;
   }
@@ -186,6 +190,7 @@ export const H4 = styled.h4`
 
   @media ${device.mobileM} {
     font-size: 16px;
+    margin-top: 130px;
   }
 
   @media ${device.mobileL} {
@@ -215,7 +220,7 @@ export const H4 = styled.h4`
 `;
 export const Information = styled.p`
   font-family: 'Poppins', sans-serif;
-  font-size: 9px;
+  font-size: 12px;
   color: ${({ theme }) =>  theme.colors.darkPrimary};
   padding: 20px 0px;
   margin: 0;
@@ -256,21 +261,22 @@ export const Bold = styled.span`
   }
 `;
 export const HouseLogo = styled.div `
-  background-image: url(${houseLogo});
-  background-repeat: no-repeat;
-  background-size: contain;
-  width: 153px;
-  height: 88px;
-  align-self: baseline;
-  position: absolute;
-  top: 670px;
-  bottom: 0;
-  left: 0;
-  margin-bottom: 22px;
-  margin-left: 13px;
+  display: none;
 
   @media ${device.tablet} {
-
+    display: block;
+    background-image: url(${houseLogo});
+    background-repeat: no-repeat;
+    background-size: contain;
+    width: 153px;
+    height: 88px;
+    align-self: baseline;
+    position: absolute;
+    top: 670px;
+    bottom: 0;
+    left: 0;
+    margin-bottom: 22px;
+    margin-left: 13px;
   }
 `;
 

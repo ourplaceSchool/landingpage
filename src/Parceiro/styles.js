@@ -88,7 +88,7 @@ export const Info = styled.div`
 `;
 export const Information = styled.p`
   font-family: "Poppins", sans-serif;
-  font-size: 9px;
+  font-size: 12px;
   color: ${({ theme }) => theme.colors.darkPrimary};
   padding: 10px 0px;
   margin: 0;
@@ -96,6 +96,7 @@ export const Information = styled.p`
   @media ${device.tablet} {
     font-size: 12px;
   }
+
   @media ${device.laptop} {
     font-size: 14px;
   }
@@ -155,7 +156,7 @@ export const Button = styled.button`
 
 export const List = styled.ul`
   font-family: "Poppins", sans-serif;
-  font-size: 9px;
+  font-size: 12px;
   color: ${({ theme }) => theme.colors.darkPrimary};
   padding: 6px 0px;
 

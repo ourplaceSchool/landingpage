@@ -52,11 +52,11 @@ export const TopBg = styled.div `
   }
 
   @media ${device.mobileL} {
-    top: -15%;
+    top: -16%;
   }
 
   @media ${device.mobileXL} {
-      top: -20%;
+      top: -22%;
       left: -5%;
   }
 

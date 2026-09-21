@@ -126,15 +126,19 @@ export const ArrowCurvey = styled.div `
   width: 70px;
   height: 70px;
   position: absolute;
-  left: 24px;
-  top: 220px;
+  top: 250px;
 
   @media ${device.mobileM} {
     left: 46px;
   }
 
   @media ${device.mobileL} {
+    top: 275px;
     left: 75px;
+  }
+
+  @media ${device.mobileXL} {
+    top: 280px;
   }
 
   @media ${device.tablet} {
@@ -286,12 +290,10 @@ export const Title2 = styled.h1`
 `;
 
 export const SubTitle2 = styled(Title2)`
-  font-size: 16px;
-  width: 70%;
-  top: 490px;
-  left: 50px;
+  display: none;
 
   @media ${device.laptopS} {
+    display: block;
     font-size: 16px;
     width: 70%;
     top: 490px;
@@ -329,12 +331,10 @@ export const SubTitle2 = styled(Title2)`
   }`;
 
 export const SubTitle3 = styled(Title2)`
-  font-size: 16px;
-  width: 70%;
-  top: 490px;
-  left: 400px;
+  display: none;
 
   @media ${device.tablet} {
+    display: block;
     font-size: 16px;
     width: 70%;
     top: 490px;
@@ -371,11 +371,10 @@ export const SubTitle3 = styled(Title2)`
     font-size: 85px;
   }`;
 export const SubTitle4 = styled(Title2)`
-  top: 410px;
-  left: 30px;
-  font-size: 20px;
+  display: none;
 
   @media ${device.tablet} {
+    display: block;
     font-size: 16px;
     width: 70%;
     top: 510px;
@@ -412,11 +411,10 @@ export const SubTitle4 = styled(Title2)`
     font-size: 85px;
   }`;
 export const SubTitle5 = styled(Title2)`
-  top: 410px;
-  left: 30px;
-  font-size: 20px;
+  display: none;
 
   @media ${device.tablet} {
+    display: block;
     font-size: 16px;
     width: 70%;
     top: 510px;
@@ -492,7 +490,7 @@ export const InfoBox = styled.div `
 `;
 export const TextInfoBox = styled.p`
   position: absolute;
-  top: 480px;
+  top: 450px;
   left: 20px;
   width: 90%;
   font-family: 'Poppins', sans-serif;
@@ -537,7 +535,9 @@ export const H5 = styled.h5 `
   margin-top: 10px;
 
   @media ${device.mobileM} {
-   margin-top: 20px;
+    width: 85%;
+    margin-top: 20px;
+    margin-left: 40px;
   }
 
   @media ${device.mobileL} {
@@ -585,11 +585,22 @@ export const Button = styled.button `
   line-height: 18px;
   z-index: 3;
   position: absolute;
-  top: 180px;
+  top: 220px;
+  left: 150px;
   /* top: 193px; */
 
   &:hover {
     background-color: ${({ theme }) =>  theme.colors.darkHover};
+  }
+
+  @media ${device.mobileM} {
+    top: 260px;
+    left: 170px;
+  }
+
+  @media ${device.mobileXL} {
+    top: 260px;
+    left: 160px;
   }
 
   @media ${device.tablet} {
@@ -700,6 +711,14 @@ export const InfoWrapper = styled.div `
   align-items: center;
   position: relative;
   margin-top: 580px;
+
+  @media ${device.mobileM} {
+    margin-top: 550px;
+  }
+
+  @media ${device.mobileL} {
+    margin-top: 500px;
+  }
 
   @media ${device.tablet} {
     flex-direction: row;
