@@ -23,16 +23,15 @@ export const Container = styled.div `
 export const BoxContainer = styled.div `
   display: flex;
   flex-direction: column;
-  align-items: center;
-  margin-top: 15px;
+  margin-top: 30px;
+  width: 100%;
 
   @media ${device.tablet} {
-    flex-direction: column;
-    align-items: start;
+
   }
 
   @media ${device.laptopM} {
-    align-items: start;
+
   }
 `;
 export const CurlyBg = styled.div `
@@ -60,6 +59,7 @@ export const CurlyBg = styled.div `
   }
 
   @media ${device.laptopM} {
+    margin-top: 75px;
     top: -30px;
     height: 640px;
   }
@@ -100,43 +100,20 @@ export const ClassroomVector = styled.div `
 `;
 
 export const Star = styled.div `
+  align-self: center;
   background-image: url(${star});
   background-repeat: no-repeat;
   background-size: contain;
+  margin-right: 100px;
   width: 20px;
-  height: 20px;
-  position: absolute;
-  right: 9px;
-  top: 38px;
-
-  @media ${device.mobileM} {
-   right: 44px;
-  }
-
-  @media ${device.mobileL} {
-   right: 65px;
-  }
-
-  @media ${device.tablet} {
-   right: 34px;
-   top: 62px;
-  }
+  height: 20px; 
 
   @media ${device.laptop} {
-   right: 45px;
-   top: 100px;
    width: 35px;
    height: 35px;
   }
 
-  @media ${device.laptopM} {
-   right: 178px;
-   top: 128px;
-  }
-
   @media ${device.desktop} {
-   right: 254px;
-   top: 188px;
    width: 55px;
    height: 55px;
   }
@@ -189,50 +166,35 @@ export const Title = styled.h1`
   position: relative;
   display: flex;
   flex-direction: column;
-  align-items: center;
-  text-align: center;
   font-family: 'Quicksand', sans-serif;
   font-size:25px;
-  color: ${({ theme }) =>  theme.colors.darkPrimary};
-  width: 70%;
-  margin-top: 35px;
+  padding-left: 100px;
   margin-bottom: 10px;
+  color: ${({ theme }) =>  theme.colors.darkPrimary};
 
 
   @media ${device.tablet} {
     font-size: 38px;
-    margin-top: 68px;
-    width: 52%;
   }
 
   @media ${device.laptop} {
     font-size: 54px;
-    width: 68%;
   }
 
   @media ${device.laptopM} {
     font-size: 69px;
-    width: 60%;
-    margin-right: 280px;
-    margin-top: 135px;
   }
 
   @media ${device.laptopL} {
-    margin-top: 130px;
   }
 
   @media ${device.desktop} {
-    display: flex;
-    align-items: center;
-    font-size: 120px;
-    margin-top: 216px;
   }
 `;
 
 export const SubTitle = styled(Title)`
   font-size: 16px;
   margin-top: 5px;
-  margin-bottom: 80px;
 
   @media ${device.tablet} {
     font-size: 24px;
@@ -294,14 +256,14 @@ export const Title2 = styled.h1`
   }
 
   @media ${device.laptopM} {
-    top: 750px;
+    top: 550px;
     font-size: 60px;
     left: 200px;
     width: 75%;
   }
 
   @media ${device.laptopL} {
-    top: 780px;
+    top: 625px;
   }
 
   @media ${device.desktop} {
@@ -331,14 +293,114 @@ export const SubTitle2 = styled(Title2)`
   }
 
   @media ${device.laptopM} {
-    top: 840px;
-    left: 303px;
-    font-size: 40px;
+    top: 680px;
+    left: 205px;
+    font-size: 30px;
     width: 75%;
   }
 
   @media ${device.laptopL} {
-    top: 870px;
+    top: 730px;
+  }
+
+  @media ${device.desktop} {
+    top: 1380px;
+    left: 560px;
+    font-size: 85px;
+  }`;
+
+export const SubTitle3 = styled(Title2)`
+  top: 410px;
+  left: 30px;
+  font-size: 20px;
+
+  @media ${device.tablet} {
+    font-size: 25px;
+    width: 70%;
+    top: 570px;
+    left: 180px;
+  }
+
+  @media ${device.laptop} {
+    font-size: 36px;
+    top: 670px;
+  }
+
+  @media ${device.laptopM} {
+    top: 715px;
+    left: 205px;
+    font-size: 30px;
+    width: 75%;
+  }
+
+    @media ${device.laptopL} {
+    top: 765px;
+  }
+
+  @media ${device.desktop} {
+    top: 1380px;
+    left: 560px;
+    font-size: 85px;
+  }`;
+export const SubTitle4 = styled(Title2)`
+  top: 410px;
+  left: 30px;
+  font-size: 20px;
+
+  @media ${device.tablet} {
+    font-size: 25px;
+    width: 70%;
+    top: 570px;
+    left: 180px;
+  }
+
+  @media ${device.laptop} {
+    font-size: 36px;
+    top: 670px;
+  }
+
+  @media ${device.laptopM} {
+    top: 680px;
+    left: 745px;
+    font-size: 30px;
+    width: 75%;
+  }
+
+  @media ${device.laptopL} {
+    top: 730px;
+  }
+
+  @media ${device.desktop} {
+    top: 1380px;
+    left: 560px;
+    font-size: 85px;
+  }`;
+export const SubTitle5 = styled(Title2)`
+  top: 410px;
+  left: 30px;
+  font-size: 20px;
+
+  @media ${device.tablet} {
+    font-size: 25px;
+    width: 70%;
+    top: 570px;
+    left: 180px;
+  }
+
+  @media ${device.laptop} {
+    font-size: 36px;
+    top: 670px;
+  }
+
+  @media ${device.laptopM} {
+    top: 715px;
+    left: 725px;
+    font-size: 30px;
+    width: 75%;
+  }
+
+  @media ${device.laptopL} {
+    top: 765px;
   }
 
   @media ${device.desktop} {
@@ -405,12 +467,12 @@ export const TextInfoBox = styled.p`
   }
 
   @media ${device.laptopM} {
-    top: 925px;
-    font-size: 22px;
+    top: 765px;
+    font-size: 20px;
   }
 
   @media ${device.laptopL} {
-    top: 970px;
+    top: 850px;
     font-size: 22px;
   }
 
@@ -422,12 +484,10 @@ export const TextInfoBox = styled.p`
 export const H5 = styled.h5 `
   color: ${({ theme }) =>  theme.colors.darkPrimary};
   font-size: 13px;
-  width: 70%;
   margin: 0;
   margin-top: 10px;
 
   @media ${device.mobileM} {
-   width: 80%;
    margin-top: 20px;
   }
 
@@ -438,20 +498,16 @@ export const H5 = styled.h5 `
 
   @media ${device.tablet} {
     font-size: 22px;
-    width: 69%;
   }
   @media ${device.laptop} {
     font-size: 25px;
-    margin-top: 80px;
   }
   @media ${device.laptopM} {
-    top: 195px;
     font-size: 32px;
     margin-left: 50px;
   }
   @media ${device.desktop} {
     font-size: 50px;
-    margin-top: 200px;
   }
 `;
 export const Button = styled.button `
