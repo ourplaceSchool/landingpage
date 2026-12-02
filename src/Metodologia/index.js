@@ -12,7 +12,6 @@ import {
   CardWrapper,
   Wrapper,
   Title,
-  SubTitle,
   Information,
   CardContainer,
   Card,
@@ -30,6 +29,16 @@ import {
   ManchaAmarela,
   ManchaLaranja,
 } from './styles'
+
+import { RotatingHeadline } from '../components/RotateText'
+
+const lifeLongTitles = [
+  'A life long learning...',
+  'Un aprendizaje para toda la vida...',
+  'Um aprendizado para toda a vida...',
+  'Un insegnamento per tutta la vita...',
+  'Un apprentissage pour toute la vie...',
+]
 
 const useStyles = {
   mobile: {
@@ -159,8 +168,7 @@ export default function Metodologia() {
   return (
     <Container id="metodologia">
         <Wrapper>
-          <Title>A Life-long learning… </Title>
-          <SubTitle>Un aprendizaje para toda la vida…</SubTitle>
+          <RotatingHeadline as={Title} items={lifeLongTitles} render={(t) => t} />
           <Information>
             Nossa metodologia de ensino de idiomas (inglês, espanhol, francês e italiano) é  baseada na criação de contextos significativos de aprendizagem, adaptados a cada faixa etária. Trabalhamos o idioma de forma natural por meio de atividades do dia a dia, como leitura, culinária, músicas, histórias, brincadeiras e desafios, promovendo um aprendizado contínuo, orgânico e eficiente.
             <br />
@@ -216,18 +224,10 @@ export default function Metodologia() {
                   style={useStyles.darkPrimary}
                 >
                   <InfoCard>
-                  É cientificamente comprovado que a introdução da música na primeira infância
-causa inúmeros benefícios tais como: melhora no aprendizado, desenvolvimento da
-expressão corporal, estímulo da memória, auxílio na coordenação motora e
-desenvolvimento da linguagem e da criatividade.
+                  É cientificamente comprovado que a introdução da música na primeira infância traz inúmeros benefícios para as crianças tais como: melhora no aprendizado, desenvolvimento da expressão corporal, estímulo da memória, auxílio na coordenação motora e desenvolvimento da linguagem e da criatividade.
                   </InfoCard>
                   <InfoCard>
-                  Por isso, criamos o nosso método no qual, por meio de muita música, brincadeiras e
-histórias, as crianças entram em contato com a sonoridade das línguas inglesa e
-espanhola e, com isso, aprendem o novo vocabulário de maneira poderosa e
-divertida, conseguindo se comunicar desde os primeiros momentos da vida como se
-estas fossem suas línguas nativas. Tudo isso enquanto se divertem e se beneficiam
-de estímulos psicomotores.
+                  Por isso, criamos o nosso método segundo o qual, por meio de muita música, brincadeiras e histórias, as crianças entram em contato com a sonoridade da língua (seja inglês, espanhol, italiano ou francês) e, com isso, aprendem o novo vocabulário de maneira eficaz e divertida, conseguindo se comunicar desde os primeiros momentos da vida da mesma forma como acontece com a própria língua materna. Tudo isso ao mesmo tempo em que se divertem e se beneficiam de estímulos psicomotores.
                   </InfoCard>
                 </Typography>
                 <HouseLogo />
@@ -274,17 +274,10 @@ de estímulos psicomotores.
                   style={useStyles.darkPrimary}
                 >
                   <InfoCard>
-                  Ainda seguindo o espectro das aulas lúdicas, com músicas, histórias e brincadeiras
-para o desenvolvimento do lado criativo das crianças, agora também aproveitamos
-de sua capacidade de produzirem pequenos registros escritos, através de jogos
-especialmente desenvolvidos para esta faixa etária! Como a partir desta faixa etária,
-as crianças já possuem alfabetização em português, passamos a utilizar livros
-didáticos e a trabalhar com as 4 habilidades comunicativas segundo, no caso do
-inglês, o Common European Framework of Reference for Languages e o Cambridge
-English Scale e, no caso do espanhol, o Marco Común Europeo de Referencia para
-las Lenguas e a escala DELE (Diploma de Español Lengua Extranjera): speaking ou
-hablar, writing ou escribir, listening ou escuchar e reading ou leer, tudo sempre em
-alto astral!
+                  Ainda dentro do contexto das aulas lúdicas, com músicas, histórias e brincadeiras para o desenvolvimento do lado criativo das crianças, agora também já dispomos de sua capacidade de começarem a produzir pequenos registros escritos, através de jogos especialmente desenvolvidos para esta faixa etária!
+                  </InfoCard>
+                  <InfoCard>
+                  Como a partir deste momento, as crianças já possuem alfabetização em português, passamos a utilizar livros didáticos e a trabalhar as quatro habilidades comunicativas segundo o Quadro Europeu Comum de Referência para as Línguas (e, no caso específico do inglês, também a Cambridge English Scale): compreensão auditiva (listening), compreensão escrita (reading), produção oral (speaking) e produção escrita (writing). Tudo sempre em alto astral e de forma bastante lúdica!
                   </InfoCard>
                 </Typography>
                 <SunIcon />
@@ -331,15 +324,16 @@ alto astral!
                   style={useStyles.darkPrimary}
                 >
                   <InfoCard>
-                  Continuamos a proporcionar um aprendizado divertido e cheio de novidades, porém
-agora respeitando as ambições da idade e substituindo as brincadeiras infantis por
-desafios e jogos estimulantes, juntamente com a metodologia adaptada de acordo
-com o Common European Framework of Reference for Languages e o Cambridge
-English Scale e o Marco Común Europeo de Referencia para las Lenguas e a escala
-DELE (Diploma de Español Lengua Extranjera)! Oferecemos também a nossos
-alunos o reforço escolar de inglês e de espanhol, caso seja necessário!
-Recentemente, integramos os livros preparatórios para os exames de <strong>Certificação
-Cambridge e DELE!</strong> Consulte-nos para maiores informações!
+                  Continuamos a proporcionar um aprendizado divertido e cheio de novidades, porém agora respeitando as ambições da idade e substituindo as brincadeiras infantis por desafios e jogos estruturantes, juntamente com a metodologia adaptada aos níveis propostos pelo Quadro Europeu Comum de Referência para as Línguas (e também pela Cambridge English Scale, no caso do inglês).
+                  </InfoCard>
+                  <InfoCard>
+                  A partir dessa faixa etária, oferecemos também aos nossos alunos aulas de reforço escolar de inglês, espanhol, português, italiano e francês, caso seja necessário!
+                  </InfoCard>
+                  <InfoCard>
+                  Recentemente, integramos ao nosso repertório bibliográfico livros preparatórios para os exames das certificações oficiais de proficiência: <strong>Cambridge, DELE, CELI e DELF/DALF</strong>.
+                  </InfoCard>
+                  <InfoCard>
+                  Consulte-nos para maiores informações!
                   </InfoCard>
                 </Typography>
                 <RainbowIcon />
@@ -386,16 +380,16 @@ Cambridge e DELE!</strong> Consulte-nos para maiores informações!
                   style={useStyles.darkPrimary}
                 >
                   <InfoCard>
-                  Levando em consideração o universo adolescente, preparamos aulas dinâmicas
-com atividades estimulantes de acordo com os interesses da idade. Utilizamos
-nosso teste de nível para definir qual livro didático de apoio será o mais adequado
-para cada aluno, baseando-se ainda no Common European Framework of
-Reference for Languages e o Cambridge English Scale e o Marco Común Europeo
-de Referencia para las Lenguas e a escala DELE (Diploma de Español Lengua
-Extranjera), focando no desenvolvimento e ensino personalizado, assim como no
-reforço escolar de inglês e de espanhol. Aderimos, à nossa grade, os livros
-preparatórios para os exames de <strong>Certificação Cambridge e DELE</strong>! Consulte-nos
-para maiores informações!
+                  Levando em consideração o universo dos adolescentes, as nossas aulas são concebidas de forma dinâmica e a partir de atividades estimulantes, de acordo com os interesses desta faixa etária.
+                  </InfoCard>
+                  <InfoCard>
+                  Utilizamos os nossos testes de nível para ajudar a definir qual livro didático de apoio será o mais adequado para cada aluno, baseando-nos também no Quadro Europeu Comum de Referência para as Línguas (além da Cambridge English Scale no caso do inglês).
+                  </InfoCard>
+                  <InfoCard>
+                  O nosso foco é no desenvolvimento e em um ensino personalizado, assim como em aulas de reforço e de acompanhamento escolar de inglês, espanhol, português, italiano e francês. Aderimos à nossa grade bibliográfica os livros preparatórios para os exames internacionais de proficiência: <strong>Cambridge, DELE, CELI e DELF/DALF</strong>.
+                  </InfoCard>
+                  <InfoCard>
+                  Consulte-nos para maiores informações!
                   </InfoCard>
                 </Typography>
                 <ManchaLaranja />
@@ -442,14 +436,7 @@ para maiores informações!
                   style={useStyles.darkPrimary}
                 >
                   <InfoCard>
-                  Oferecemos a nossos alunos adultos aulas personalizadas, utilizando como base o
-Common European Framework of Reference for Languages e o Cambridge English
-Scale e o Marco Común Europeo de Referencia para las Lenguas e a escala DELE
-(Diploma de Español Lengua Extranjera) para determinar os níveis de proficiência de
-cada um. A partir de nossa análise, passamos para o processo de criação das aulas,
-com abordagens definidas a partir dos pontos fracos e fortes e as demandas
-individuais de cada aluno, focando em seu desenvolvimento completo. Tudo isso
-sem perder a essência da nossa escola.
+                  Oferecemos aos nossos alunos adultos aulas personalizadas, utilizando como base o Quadro Europeu Comum de Referência para as Línguas (além da Cambridge English Scale no caso do ensino de inglês) para determinar os níveis de proficiência de cada um. A partir de nossa análise, passamos para o processo de concepção das aulas, com abordagens definidas segundo os pontos fortes e fracos e as demandas individuais de cada aluno, focando em seu desenvolvimento completo. Tudo isso sem perder a essência da nossa metodologia, pautada por um ensino afetivo e individualizado.
                   </InfoCard>
                 </Typography>
                 <ManchaAmarela />

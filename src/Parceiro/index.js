@@ -31,12 +31,12 @@ export default function Parceiro() {
               interativa para seus alunos e colaboradores.
               <br />
               <br />
-              Para <b>Escolas</b>: Complementamos o seu currículo com aulas
-              envolventes de inglês e espanhol, alinhadas ao nível e
-              necessidades dos alunos.
+              Para <b>escolas</b>: complementamos o seu currículo com aulas
+              envolventes de inglês, espanhol, italiano, francês e de reforço
+              de português, alinhadas ao nível e às necessidades dos alunos.
               <br />
               <br />
-              Para <b>Empresas</b>: Potencialize a sua equipe com cursos
+              Para <b>empresas</b>: potencialize a sua equipe com cursos
               personalizados, focados em comunicação para o ambiente corporativo
               e internacional.
               <br />

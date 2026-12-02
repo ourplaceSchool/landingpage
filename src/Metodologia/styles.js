@@ -43,7 +43,9 @@ export const Title = styled.h1`
   text-align: center;
   font-family: 'Quicksand', sans-serif;
   font-size: 25px;
-  margin-bottom: 0px;
+  min-height: 2.6em;
+  align-items: center;
+  margin-bottom: 30px;
   margin-top: 0px;
   color: ${({ theme }) =>  theme.colors.darkPrimary};
 
@@ -57,24 +59,6 @@ export const Title = styled.h1`
 
   @media ${device.desktop} {
     font-size: 100px;
-  }
-`;
-
-export const SubTitle = styled(Title)`
-  margin-top: 10px;
-  margin-bottom: 40px;
-  font-size: 15px;
-
-  @media ${device.tablet} {
-    font-size: 18px;
-  }
-
-  @media ${device.laptopM} {
-    font-size: 36px;
-  }
-
-  @media ${device.desktop} {
-    font-size: 70px;
   }
 `;
 
@@ -314,51 +298,42 @@ export const SunIcon = styled.div `
   background-image: url(${sunIcon});
   background-repeat: no-repeat;
   background-size: contain;
-  width: 149px;
-  height: 154px;
-  align-self: baseline;
-  z-index: 1;
-  position: absolute;
-  bottom: -2px;
-  right: -33px;
+  display: block;
+  position: relative;
+  width: 100px;
+  height: 100px;
+  margin: 10px -30px -30px auto; /* encosta no canto inferior direito do modal */
   opacity: 0.5;
   transform: rotate(-90deg);
+  pointer-events: none;
+  z-index: 0;
 `;
 export const HouseLogo = styled.div `
   background-image: url(${houseLogo});
   background-repeat: no-repeat;
   background-size: contain;
   opacity: .6;
-  width: 153px;
-  height: 88px;
-  align-self: baseline;
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  margin-bottom: 22px;
-  margin-left: 13px;
+  display: block;
+  position: relative;
+  width: 120px;
+  height: 70px;
+  margin: 10px 0 -30px -30px; /* encosta no canto inferior esquerdo do modal (padding 30px) */
+  pointer-events: none;
   z-index: 0;
-
-  @media ${device.tablet} {
-
-  }
 `;
 export const RainbowIcon = styled.div `
   background-image: url(${rainbowIcon});
   background-repeat: no-repeat;
   background-size: contain;
+  background-position: bottom left;
   opacity: .6;
-  width: 153px;
-  height: 88px;
-  align-self: baseline;
-  position: absolute;
-  bottom: -12px;
-  left: 0;
+  display: block;
+  position: relative;
+  width: 120px;
+  height: 70px;
+  margin: 10px 0 -30px -30px; /* encosta no canto inferior esquerdo do modal (padding 30px) */
+  pointer-events: none;
   z-index: 0;
-
-  @media ${device.tablet} {
-
-  }
 `;
 
 export const ManchaLaranja = styled.div `
@@ -366,33 +341,24 @@ export const ManchaLaranja = styled.div `
   background-repeat: no-repeat;
   background-size: contain;
   opacity: .4;
-  width: 153px;
-  height: 88px;
-  align-self: baseline;
-  position: absolute;
-  bottom: -2px;
-  left: -5px;
+  display: block;
+  position: relative;
+  width: 120px;
+  height: 70px;
+  margin: 10px 0 -30px -30px; /* encosta no canto inferior esquerdo do modal (padding 30px) */
+  pointer-events: none;
   z-index: 0;
-  transform: rotate(15deg);
-
-  @media ${device.tablet} {
-
-  }
 `;
 export const ManchaAmarela = styled.div `
   background-image: url(${manchaAmarela});
   background-repeat: no-repeat;
   background-size: contain;
   opacity: .6;
-  width: 153px;
-  height: 88px;
-  align-self: baseline;
-  position: absolute;
-  bottom: 0;
-  left: 1px;
+  display: block;
+  position: relative;
+  width: 120px;
+  height: 70px;
+  margin: 10px 0 -30px -30px; /* encosta no canto inferior esquerdo do modal (padding 30px) */
+  pointer-events: none;
   z-index: 0;
-
-  @media ${device.tablet} {
-
-  }
 `;

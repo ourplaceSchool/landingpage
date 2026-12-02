@@ -6,7 +6,7 @@ const phrases = [
   "No matter where,",
   "No importa dónde,",
   "Onde quer que seja,",
-  "Peu importe onde,",
+  "Peu importe où,",
   "Non importa dove,",
 ];
 
@@ -14,14 +14,14 @@ const subphrases = [
   "we get there!",
   "llegaremos allá!",
   "a gente chega lá!",
-  "nós chegaremos lá!",
+  "nous y arriverons !",
   "ci arriviamo!",
 ];
 
-const INTERVAL = 3500; // tempo que cada frase fica visível (ms)
-const TRANSITION = 400; // precisa bater com a duração da animação acima
+const INTERVAL = 2500;
+const TRANSITION = 250;
 
-export const RotatingTitle = ({ StarComponent }) => {
+export const useRotatingIndex = (length, interval = INTERVAL) => {
   const [index, setIndex] = useState(0);
   const [fading, setFading] = useState(false);
   const [paused, setPaused] = useState(false);
@@ -29,23 +29,36 @@ export const RotatingTitle = ({ StarComponent }) => {
   useEffect(() => {
     if (paused) return;
 
+    let fadeTimer;
     const timer = setInterval(() => {
       setFading(true);
-      setTimeout(() => {
-        setIndex((prev) => (prev + 1) % phrases.length);
+      fadeTimer = setTimeout(() => {
+        setIndex((prev) => (prev + 1) % length);
         setFading(false);
       }, TRANSITION);
-    }, INTERVAL);
+    }, interval);
 
-    return () => clearInterval(timer);
-  }, [paused]);
+    return () => {
+      clearInterval(timer);
+      clearTimeout(fadeTimer);
+    };
+  }, [paused, length, interval]);
+
+  return {
+    index,
+    fading,
+    pauseHandlers: {
+      onMouseEnter: () => setPaused(true),
+      onMouseLeave: () => setPaused(false),
+    },
+  };
+};
+
+export const RotatingTitle = ({ StarComponent }) => {
+  const { index, fading, pauseHandlers } = useRotatingIndex(phrases.length);
 
   return (
-    <Title
-      onMouseEnter={() => setPaused(true)}
-      onMouseLeave={() => setPaused(false)}
-      aria-live="polite"
-    >
+    <Title {...pauseHandlers} aria-live="polite">
       <RotatingText $fading={fading}>
         {phrases[index]}
         <br />
@@ -53,5 +66,15 @@ export const RotatingTitle = ({ StarComponent }) => {
       </RotatingText>
       {StarComponent}
     </Title>
+  );
+};
+
+export const RotatingHeadline = ({ as: Wrapper, items, render, interval = 3000 }) => {
+  const { index, fading, pauseHandlers } = useRotatingIndex(items.length, interval);
+
+  return (
+    <Wrapper {...pauseHandlers} aria-live="polite">
+      <RotatingText $fading={fading}>{render(items[index])}</RotatingText>
+    </Wrapper>
   );
 };

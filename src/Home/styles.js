@@ -41,7 +41,7 @@ export const CurlyBg = styled.div `
     display: block;
     background-image: url(${whiteBg});
     background-repeat: no-repeat;
-    background-size: contain;
+    background-size: 100% 100%; /* estica a onda para cobrir toda a largura */
     width: 100%;
     height: 340px;
     z-index: 1;
@@ -142,24 +142,24 @@ export const ArrowCurvey = styled.div `
   }
 
   @media ${device.tablet} {
-    top: 350px;
+    top: 395px;
     left: 95px;
   }
   
   @media ${device.laptopS} {
-    top: 350px;
+    top: 395px;
     left: 95px;
   }
 
   @media ${device.laptop} {
-    top: 400px;
+    top: 425px;
     left: 151px;
     width: 90px;
     height: 90px;
   }
 
   @media ${device.laptopM} {
-    top: 480px;
+    top: 520px;
     left: 310px;
   }
 
@@ -177,9 +177,13 @@ export const Title = styled.h1`
   flex-direction: column;
   font-family: 'Quicksand', sans-serif;
   font-size:25px;
-  padding-left: 100px;
+  padding-left: 30px;
   margin-bottom: 10px;
   color: ${({ theme }) =>  theme.colors.darkPrimary};
+
+  @media ${device.mobileM} {
+    padding-left: 100px;
+  }
 
 
   @media ${device.tablet} {
@@ -245,18 +249,27 @@ export const Title2 = styled.h1`
   display: flex;
   flex-direction: column;
   align-items: center;
+  justify-content: center;
   text-align: center;
   font-family: 'Quicksand', sans-serif;
   font-size: 30px;
   color: ${({ theme }) =>  theme.colors.darkPrimary};
   width: 85%;
 
+  & > span {
+    display: flex;
+    flex-direction: inherit;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
   @media ${device.tablet} {
     flex-direction: row;
-    width: 80%;
+    width: 100%;
     font-size: 33px;
     top: 430px;
-    left: 165px;
+    left: 0;
   }
 
   @media ${device.laptopS} {
@@ -271,9 +284,7 @@ export const Title2 = styled.h1`
 
   @media ${device.laptopM} {
     top: 550px;
-    font-size: 60px;
-    left: 200px;
-    width: 75%;
+    font-size: 54px;
   }
 
   @media ${device.laptopL} {
@@ -284,182 +295,8 @@ export const Title2 = styled.h1`
     display: flex;
     align-items: center;
     top: 1220px;
-    left: 400px;
     font-size: 120px;
   }
-`;
-
-export const SubTitle2 = styled(Title2)`
-  display: none;
-
-  @media ${device.laptopS} {
-    display: block;
-    font-size: 16px;
-    width: 70%;
-    top: 490px;
-    left: 50px;
-  }
-
-  @media ${device.laptopS} {
-    font-size: 16px;
-    width: 70%;
-    top: 490px;
-    left: 50px;
-  }
-
-  @media ${device.laptop} {
-    font-size: 24px;
-    top: 560px;
-    left: 50px;
-  }
-
-  @media ${device.laptopM} {
-    top: 680px;
-    left: 205px;
-    font-size: 30px;
-    width: 75%;
-  }
-
-  @media ${device.laptopL} {
-    top: 730px;
-  }
-
-  @media ${device.desktop} {
-    top: 1380px;
-    left: 560px;
-    font-size: 85px;
-  }`;
-
-export const SubTitle3 = styled(Title2)`
-  display: none;
-
-  @media ${device.tablet} {
-    display: block;
-    font-size: 16px;
-    width: 70%;
-    top: 490px;
-    left: 400px;
-  }
-  
-  @media ${device.laptopS} {
-    font-size: 16px;
-    width: 70%;
-    top: 490px;
-    left: 400px;
-  }
-
-  @media ${device.laptop} {
-    font-size: 24px;
-    top: 590px;
-    left: 50px;
-  }
-
-  @media ${device.laptopM} {
-    top: 715px;
-    left: 205px;
-    font-size: 30px;
-    width: 75%;
-  }
-
-    @media ${device.laptopL} {
-    top: 765px;
-  }
-
-  @media ${device.desktop} {
-    top: 1380px;
-    left: 560px;
-    font-size: 85px;
-  }`;
-export const SubTitle4 = styled(Title2)`
-  display: none;
-
-  @media ${device.tablet} {
-    display: block;
-    font-size: 16px;
-    width: 70%;
-    top: 510px;
-    left: 50px;
-  }
-
-  @media ${device.laptopS} {
-    font-size: 16px;
-    width: 70%;
-    top: 510px;
-    left: 50px;
-  }
-
-  @media ${device.laptop} {
-    font-size: 24px;
-    top: 560px;
-    left: 500px;
-  }
-
-  @media ${device.laptopM} {
-    top: 680px;
-    left: 745px;
-    font-size: 30px;
-    width: 75%;
-  }
-
-  @media ${device.laptopL} {
-    top: 730px;
-  }
-
-  @media ${device.desktop} {
-    top: 1380px;
-    left: 560px;
-    font-size: 85px;
-  }`;
-export const SubTitle5 = styled(Title2)`
-  display: none;
-
-  @media ${device.tablet} {
-    display: block;
-    font-size: 16px;
-    width: 70%;
-    top: 510px;
-    left: 400px;
-  }
-
-  @media ${device.laptopS} {
-    font-size: 16px;
-    width: 70%;
-    top: 510px;
-    left: 400px;
-  }
-
-  @media ${device.laptop} {
-    font-size: 24px;
-    top: 590px;
-    left: 500px;
-  }
-
-  @media ${device.laptopM} {
-    top: 715px;
-    left: 725px;
-    font-size: 30px;
-    width: 75%;
-  }
-
-  @media ${device.laptopL} {
-    top: 765px;
-  }
-
-  @media ${device.desktop} {
-    top: 1380px;
-    left: 560px;
-    font-size: 85px;
-  }`;
-
-export const PrimaryColor = styled.span`
-  color: ${({ theme }) => theme.colors.primary};
-  @media ${device.tablet} {
-    margin-left: 10px;
-  }
-  @media ${device.laptopM} {
-    margin-left: 15px;
-  }
-
 `;
 
 export const Color = styled.span`
@@ -478,7 +315,7 @@ export const Color = styled.span`
   }
 
   @media ${device.laptopM} {
-    font-size: 76px;
+    font-size: 64px;
   }
 
   @media ${device.desktop} {
@@ -491,7 +328,7 @@ export const InfoBox = styled.div `
 export const TextInfoBox = styled.p`
   position: absolute;
   top: 450px;
-  left: 20px;
+  left: 5%; /* 5% + 90% de largura = centralizado */
   width: 90%;
   font-family: 'Poppins', sans-serif;
   font-size: 14px;
@@ -521,6 +358,9 @@ export const TextInfoBox = styled.p`
   @media ${device.laptopL} {
     top: 850px;
     font-size: 22px;
+    left: 50%;
+    transform: translateX(-50%);
+    max-width: 1300px;
   }
 
   @media ${device.desktop} {
@@ -531,6 +371,7 @@ export const TextInfoBox = styled.p`
 export const H5 = styled.h5 `
   color: ${({ theme }) =>  theme.colors.darkPrimary};
   font-size: 13px;
+  text-align: center;
   margin: 0;
   margin-top: 10px;
 
@@ -606,12 +447,12 @@ export const Button = styled.button `
   @media ${device.tablet} {
     font-size: 14px;
     width: 223px;
-    top: 320px;
+    top: 365px;
     left: 180px;
   }
   
   @media ${device.laptopS} {
-    top: 320px;
+    top: 365px;
     left: 180px;
   }
 
@@ -619,12 +460,12 @@ export const Button = styled.button `
     font-size: 18px;
     width: 277px;
     height: 35px;
-    top: 380px;
+    top: 410px;
     left: 270px;
   }
 
   @media ${device.laptopM} {
-    top: 424px;
+    top: 475px;
     left: 420px;
   }
 

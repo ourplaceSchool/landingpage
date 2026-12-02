@@ -2,6 +2,7 @@ import styled from "styled-components";
 import { device } from '../../device';
 import topMenuVector from '../../assets/images/top-menu-vector.png'
 import logoHorizontal from '../../assets/images/logo-horizontal.png'
+import logoColor from '../../assets/images/house-logo.png'
 
 export const Container = styled.div `
   display: flex;
@@ -87,11 +88,13 @@ export const TopBg = styled.div `
 `;
 
 export const Logo = styled.div `
-  background-image: url(${logoHorizontal});
+  background-image: url(${logoColor});
   background-repeat: no-repeat;
   background-size: contain;
-  width: 20%;
-  height: 60%;
+  flex-shrink: 0;
+  width: 90px;
+  height: 46px;
+  margin-top: 40px;
   z-index: 1;
 
   /* @media ${device.mobileM} {
@@ -118,7 +121,10 @@ export const Logo = styled.div `
   } */
 
   @media ${device.laptopS}{
+    background-image: url(${logoHorizontal});
     width: 120px;
+    height: 60%;
+    margin-top: 0;
   }
 
   /* @media ${device.laptopM}{
