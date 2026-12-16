@@ -31,6 +31,7 @@ import {
 } from './styles'
 
 import { RotatingHeadline } from '../components/RotateText'
+import AccordionList from '../components/Accordion';
 
 const lifeLongTitles = [
   'A life long learning...',
@@ -162,6 +163,54 @@ export default function Metodologia() {
       return e.current = useStyles.laptopL
     }
   }
+
+  const classTypes = [
+    {
+      id: 'aula-individuais',
+      title: 'Aulas Individuais',
+      content: (
+        <>
+        100% personalizadas. 100% focadas em você.<br/>
+        As aulas individuais permitem um plano totalmente adaptado às suas necessidades, com flexibilidade de ritmo, conteúdos e profundidade. Ideal para quem tem objetivos específicos, agenda mais complexa ou deseja acelerar o aprendizado.<br/>
+        Aqui, o seu processo é prioridade.
+        </>
+      ),
+    },
+    {
+      id: 'aula-grupo',
+      title: 'Aulas em Grupo (até 4 alunos)',
+      content: (
+        <>
+        Aprender em grupo, sem perder a personalização.<br/>
+        Turmas reduzidas (máximo de 4 alunos) garantem participação ativa, troca de experiências e acompanhamento próximo.<br/>
+        Os grupos são organizados por nível e objetivos semelhantes, mantendo o foco e a qualidade.<br/>
+        Você aprende junto — mas continua sendo visto.
+        </>
+      ),
+    },
+    {
+      id: 'aula-criancas',
+      title: 'Aulas para Crianças',
+      content: (
+        <>
+        Aprendizado leve, natural e significativo.<br/>
+        As aulas para crianças são construídas a partir de metodologias lúdicas e interativas, respeitando a idade e o estágio de desenvolvimento. Trabalhamos vocabulário, compreensão e comunicação por meio de jogos, histórias e situações do cotidiano.<br/>
+        O objetivo é criar familiaridade com o idioma e uma relação positiva com o aprendizado desde cedo.
+        </>
+      ),
+    },
+    {
+      id: 'testes-proeficiencia',
+      title: 'Preparação para Testes de Proficiência',
+      content: (
+        <>
+        Preparação estratégica e direcionada para exames oficiais.<br/>
+        Oferecemos acompanhamento específico para testes de proficiência em inglês e espanhol, com foco em estrutura de prova, gestão de tempo, prática orientada e desenvolvimento das habilidades exigidas.<br/>
+        Você se prepara com método, segurança e clareza sobre o que será avaliado.
+        </>
+      ),
+    },
+  ]
 
 
 
@@ -443,8 +492,8 @@ export default function Metodologia() {
               </Box>
             </Modal>
           </CardContainer>
-
         </CardWrapper>
+        <AccordionList items={classTypes}/>
     </Container>
   )
 }

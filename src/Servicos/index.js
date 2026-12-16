@@ -1,15 +1,9 @@
-import React, { useState, useEffect } from 'react'
+import React from 'react'
 
 import {
   Container,
-  Accordion,
-  AccordionItem,
-  AccordionHeader,
-  AccordionIcon,
-  AccordionPanel,
-  AccordionContent,
 } from './styles'
-import ImageCarousel from '../components/ImageCarousel'
+import AccordionList from '../components/Accordion'
 
 const languages = [
   {
@@ -78,115 +72,10 @@ const languages = [
   },
 ]
 
-const classTypes = [
-  {
-    id: 'aula-individuais',
-    title: 'Aulas Individuais',
-    // Adicionar as imagens aqui: [{ src: '...', alt: '...' }]
-    images: [],
-    content: (
-      <>
-      100% personalizadas. 100% focadas em você.<br/>
-      As aulas individuais permitem um plano totalmente adaptado às suas necessidades, com flexibilidade de ritmo, conteúdos e profundidade. Ideal para quem tem objetivos específicos, agenda mais complexa ou deseja acelerar o aprendizado.<br/>
-      Aqui, o seu processo é prioridade.
-      </>
-    ),
-  },
-  {
-    id: 'aula-grupo',
-    title: 'Aulas em Grupo (até 4 alunos)',
-    // Adicionar as imagens aqui: [{ src: '...', alt: '...' }]
-    images: [],
-    content: (
-      <>
-      Aprender em grupo, sem perder a personalização.<br/>
-      Turmas reduzidas (máximo de 4 alunos) garantem participação ativa, troca de experiências e acompanhamento próximo.<br/>
-      Os grupos são organizados por nível e objetivos semelhantes, mantendo o foco e a qualidade.<br/>
-      Você aprende junto — mas continua sendo visto.
-      </>
-    ),
-  },
-  {
-    id: 'aula-criancas',
-    title: 'Aulas para Crianças',
-    // Adicionar as imagens aqui: [{ src: '...', alt: '...' }]
-    images: [],
-    content: (
-      <>
-      Aprendizado leve, natural e significativo.<br/>
-      As aulas para crianças são construídas a partir de metodologias lúdicas e interativas, respeitando a idade e o estágio de desenvolvimento. Trabalhamos vocabulário, compreensão e comunicação por meio de jogos, histórias e situações do cotidiano.<br/>
-      O objetivo é criar familiaridade com o idioma e uma relação positiva com o aprendizado desde cedo.
-      </>
-    ),
-  },
-  {
-    id: 'testes-proeficiencia',
-    title: 'Preparação para Testes de Proficiência',
-    content: (
-      <>
-      Preparação estratégica e direcionada para exames oficiais.<br/>
-      Oferecemos acompanhamento específico para testes de proficiência em inglês e espanhol, com foco em estrutura de prova, gestão de tempo, prática orientada e desenvolvimento das habilidades exigidas.<br/>
-      Você se prepara com método, segurança e clareza sobre o que será avaliado.
-      </>
-    ),
-  },
-]
-
-function ServiceAccordion({ items }) {
-  const [openId, setOpenId] = useState(items[0].id)
-
-  const toggle = (id) => setOpenId((current) => (current === id ? null : id))
-
-  useEffect(() => {
-    const ids = items.map((item) => item.id)
-    const openFromHash = (hash) => {
-      const id = (hash || '').replace('#', '')
-      if (ids.includes(id)) setOpenId(id)
-    }
-
-    openFromHash(window.location.hash)
-
-    const onClick = (e) => {
-      const link = e.target.closest && e.target.closest('a[href^="#"]')
-      if (link) openFromHash(link.getAttribute('href'))
-    }
-    document.addEventListener('click', onClick)
-    return () => document.removeEventListener('click', onClick)
-  }, [items])
-
-  return (
-    <Accordion>
-      {items.map(({ id, title, content, images }) => {
-        const isOpen = openId === id
-        return (
-          <AccordionItem key={id} id={id} $open={isOpen}>
-            <AccordionHeader
-              type="button"
-              aria-expanded={isOpen}
-              aria-controls={`${id}-panel`}
-              onClick={() => toggle(id)}
-            >
-              {title}
-              <AccordionIcon $open={isOpen} aria-hidden="true" />
-            </AccordionHeader>
-            <AccordionPanel id={`${id}-panel`} role="region" $open={isOpen}>
-              <div>
-                <AccordionContent>{content}</AccordionContent>
-                {images && <ImageCarousel images={images} label={`Imagens: ${title}`} />}
-              </div>
-            </AccordionPanel>
-          </AccordionItem>
-        )
-      })}
-    </Accordion>
-  )
-}
-
 export default function Servicos() {
   return (
     <Container>
-      <ServiceAccordion items={languages} />
-      <ServiceAccordion items={classTypes} />
+      <AccordionList items={languages} />
     </Container>
   )
 }
